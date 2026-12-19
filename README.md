@@ -1,3 +1,5 @@
+<img src="./.github/signal.svg" width="100%" alt="DPlearn — Differential privacy  /  Interactive course" />
+
 <div align="center">
 
 # DPlearn
@@ -116,3 +118,7 @@ MIT — use it, remix it, teach with it.
 Built for learning. Built for teaching. Built to make differential privacy click.
 
 </div>
+
+---
+
+<sub>[MRG-Hazmatz](https://github.com/MRG-Hazmatz) &nbsp; / &nbsp; [GRC ISO Auditor](https://github.com/MRG-Hazmatz/grc-auditor) &nbsp; · &nbsp; [DPlearn](https://github.com/MRG-Hazmatz/dplearn) &nbsp; · &nbsp; [CC Simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator)</sub>
